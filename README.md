@@ -214,6 +214,7 @@
 - [Sirene.fr](https://www.sirene.fr/) - Base données INSEE entreprises (données officielles)
 - [Societe.com](https://www.societe.com/) - Répertoire français entreprises (données libres)
 - [OpenRegistry](https://openregistry.sophymarine.com) - Registre officiel (RNE / INSEE Sirene / RNA) en direct, recherche d'entreprises et dirigeants 
+- [Sirenic](https://api.sirenic.eu/) - Données officielles des entreprises françaises et européennes (INSEE Sirene, INPI RNE, BODACC, VIES, listes de sanctions) : recherche gratuite par nom ou SIREN sans compte, API avec clé gratuite (150 appels par mois)
 - [Représentants.gouv.fr](https://www2.assemblee-nationale.fr/deputes/recherche) - Liste députés français, CV, travaux
 - [Data.gouv.fr](https://www.data.gouv.fr/) - Portail données publiques France
 - [Piratage.fr](https://www.piratage.fr) - Registre sourcé des fuites de données de l'État français (API, CSV).
