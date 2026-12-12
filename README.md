@@ -509,6 +509,7 @@ Voici une sélection d’entreprises reconnues à l’international pour leurs s
 - **Farallon, LLC (USA)** – Investigations et analyse OSINT multi-sources, due diligence, monitoring réputationnel. [Site officiel](https://farallon.io/)  
 - **TextOre** – Analyse stratégique et géopolitique, opérations d’influence, veille multilingue. [Site officiel](https://www.textore.net/about/)
 - **OSINT SA** – Expertise en renseignement stratégique, analyse OSINT, cybersécurité et veille informationnelle. [Site officiel](https://www.osint.sa/)
+- **UserSearch** – Plateforme réunissant les données OSINT premium de plusieurs fournisseurs, avec recherches par pseudonyme, e-mail et téléphone, dossiers et rapports. Certaines recherches de pseudonymes sont accessibles sans compte ; l’accès complet nécessite un compte et les données premium sont payantes. [Site officiel](https://usersearch.com/)
 
 ---
 <br>
