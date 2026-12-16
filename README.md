@@ -190,6 +190,7 @@
 - [Manhole](https://manhole.co.il/coversMap.asp?sr=all%3D1) - Cartographie infrastructure souterraine
 - [Tineye](https://www.tineye.com/)- Reverse image search API
 - [DNSai](https://dnsai.com/dns-tools/) - Outils API pour DNS, WHOIS, SPF/DKIM/DMARC et blacklist
+- [NetAPI](https://netapi.com/datasets-all-domains/) - Base quotidienne des noms de domaine de 1 400+ extensions avec IP, serveurs DNS, registrar et dates d'enregistrement, plus la liste des domaines créés et supprimés chaque jour
 
 #### 🔓 Outils Open-Source (Performants & Peu Connus)
 - [Holehe](https://github.com/megadose/holehe) - Vérifie si un email est associé à différentes plateformes web
