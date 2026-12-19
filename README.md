@@ -200,6 +200,7 @@
 - [Gitdorker](https://github.com/obheda12/GitDorker) - Détecte fuites sensibles sur GitHub
 - [Subfinder](https://github.com/projectdiscovery/subfinder) - Énumération sous-domaines massif
 - [Knockpy](https://github.com/guelfoweb/knock) - Énumération DNS sous-domaines
+- [Scanify](https://scanify.to) - Analyse URL, fichiers et IP (phishing, malwares), gratuit sans compte
   
 ---
 <br>
